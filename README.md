@@ -1,4 +1,4 @@
-# S# ShopEase — Interactive Front-End Storefront
+# ShopEase — Interactive Front-End Storefront
 
 An interactive front-end e-commerce storefront built with **HTML**, **CSS**, and **Vanilla JavaScript**, featuring dynamic product rendering, live filtering, wishlist management, product details modal, and a persistent shopping cart via `localStorage`.
 
